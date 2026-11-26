@@ -24,7 +24,7 @@ Move your hand in front of the camera to draw in real-time. Press q to quit the 
 
 Clone the repository:
 ```bash
-git clone https://github.com/yourusername/aircanvas.git
+git clone https://github.com/SravyaMummana2006/aircanvas.git
 cd aircanvas
 ```
 Create a virtual environment (optional but recommended):
